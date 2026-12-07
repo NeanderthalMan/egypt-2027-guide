@@ -1,4 +1,4 @@
-const CACHE = 'egypt-e4279fd042';
+const CACHE = 'egypt-2a3f35d123';
 const FILES = ["./", "index.html", "manifest.webmanifest", "icon.svg", "maps/abu-simbel.jpg", "maps/abydos.jpg", "maps/aswan-area.jpg", "maps/cairo-area.jpg", "maps/dahshur.jpg", "maps/dendera.jpg", "maps/east-bank.jpg", "maps/edfu.jpg", "maps/egyptian-museum.jpg", "maps/elephantine.jpg", "maps/esna.jpg", "maps/gem.jpg", "maps/giza.jpg", "maps/kom-ombo.jpg", "maps/luxor-area.jpg", "maps/nubian-museum.jpg", "maps/philae.jpg", "maps/route.jpg", "maps/saqqara.jpg", "maps/unfinished-obelisk.jpg", "maps/west-bank.jpg"];
 self.addEventListener('install', e => {
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting()));
